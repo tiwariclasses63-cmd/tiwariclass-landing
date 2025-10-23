@@ -4,7 +4,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://tiwariclasses.com/sitemap.xml
+Sitemap: https://tiwariclass.com/sitemap.xml
 
 # Disallow admin and private files
 Disallow: /admin/
