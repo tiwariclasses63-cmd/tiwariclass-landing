@@ -1,0 +1,15 @@
+# Robots.txt for Tiwari Classes
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://tiwariclasses.com/sitemap.xml
+
+# Disallow admin and private files
+Disallow: /admin/
+Disallow: /*.json$
+Disallow: /README.md
+
+# Crawl-delay
+Crawl-delay: 10
